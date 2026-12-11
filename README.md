@@ -8,7 +8,7 @@
 
 Get the newest installer from **[Releases → Latest](https://github.com/marcusdavidus/unicorn-releases/releases/latest)**.
 
-Current version: **1.0.2 „Inti”** (Path of Exile 2 1.0, 2026-12-11)
+Current version: **1.0.3 „Inti”** (Path of Exile 2 1.0, 2026-12-11)
 
 - Character Load works with Path of Building 2 0.25 / 1.0.
 - Equipment screen shows your class figure, and your ascendancy once you pick one (all 10 classes, 27 ascendancies).
